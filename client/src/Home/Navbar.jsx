@@ -87,6 +87,11 @@ const Navbar = () => {
                                     <a className="nav-link " aria-current="page">Cars</a>
                                 </li>
                             </Link>
+                            <Link to='/san-antonio' style={{ textDecoration: 'none' }}>
+                                <li className="nav-item">
+                                    <a className="nav-link " aria-current="page">SA Picks</a>
+                                </li>
+                            </Link>
                             <Link to='/cart' style={{ textDecoration: 'none' }}>
                                 <li className="nav-item">
                                     <i class="fa"><AiOutlineShoppingCart size={25} color='blueviolet' /></i>
