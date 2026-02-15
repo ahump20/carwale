@@ -8,6 +8,7 @@ import {
 } from "react-icons/fa";
 import { TbEngine } from "react-icons/tb";
 import { BsFuelPumpFill } from "react-icons/bs";
+import CarIllustration from "./CarIllustration";
 
 const SanAntonioCarCard = ({ car, expanded, onToggleExpand }) => {
   return (
@@ -32,9 +33,13 @@ const SanAntonioCarCard = ({ car, expanded, onToggleExpand }) => {
           </span>
         </div>
 
-        {/* Image Placeholder */}
-        <div className="sa-car-image-placeholder text-center">
-          <span>{car.name}</span>
+        {/* Car Illustration */}
+        <div className="sa-car-illustration">
+          <CarIllustration
+            brand={car.brand}
+            bodyStyle={car.bodyStyle}
+            name={car.name}
+          />
         </div>
 
         <div className="card-body d-flex flex-column">

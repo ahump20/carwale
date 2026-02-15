@@ -79,16 +79,14 @@
   z-index: 2;
 }
 
-/* Image Placeholder */
-.sa-car-image-placeholder {
-  background: linear-gradient(135deg, #e8ddfb, #d5c2ff);
-  height: 140px;
+/* Car Illustration */
+.sa-car-illustration {
+  background: linear-gradient(135deg, #f5f0ff, #ece4ff);
+  padding: 15px 20px 5px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 700;
-  font-size: 16px;
-  color: #6a0dad;
+  min-height: 150px;
   border-top: 1px solid #eee;
   border-bottom: 1px solid #eee;
 }
@@ -160,6 +158,89 @@
   padding: 60px 20px;
 }
 
+/* Deal Finder Section */
+.sa-deal-section {
+  background: linear-gradient(135deg, #f8f5ff, #ece4ff);
+  border: 2px solid #d5c2ff;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 40px;
+}
+.sa-deal-section h3 {
+  font-family: "Open Sans";
+  font-weight: 800;
+  color: #101010;
+}
+.sa-deal-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+  border: 1px solid #e8e0f5;
+  transition: box-shadow 0.2s ease;
+}
+.sa-deal-card:hover {
+  box-shadow: 0 4px 15px rgba(132, 0, 255, 0.1);
+}
+.sa-deal-card h5 {
+  font-weight: 700;
+  font-size: 16px;
+}
+.sa-deal-card p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+.sa-deal-card ul {
+  padding-left: 0;
+  list-style: none;
+  margin-bottom: 0;
+}
+.sa-deal-card ul li {
+  font-size: 13px;
+  padding: 3px 0;
+  color: #444;
+}
+.sa-deal-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+/* Price comparison table */
+.sa-price-table {
+  font-size: 13px;
+}
+.sa-price-table th {
+  background: #f3eefe;
+  color: #333;
+  font-weight: 700;
+  border-bottom: 2px solid blueviolet;
+}
+.sa-price-table td {
+  vertical-align: middle;
+}
+.sa-best-value-badge {
+  background: #e6f9e6;
+  color: #2d7d2d;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.sa-top-pick-badge {
+  background: #f3eefe;
+  color: blueviolet;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
 /* Responsive */
 @media (max-width: 991px) {
   .sa-hero-title {
@@ -167,6 +248,9 @@
   }
   .sa-hero-banner {
     padding: 100px 0 40px;
+  }
+  .sa-deal-section {
+    padding: 20px;
   }
 }
 @media (max-width: 767px) {
@@ -176,8 +260,8 @@
   .sa-hero-subtitle {
     font-size: 15px;
   }
-  .sa-car-image-placeholder {
-    height: 110px;
-    font-size: 14px;
+  .sa-car-illustration {
+    min-height: 120px;
+    padding: 10px 15px 0;
   }
 }
